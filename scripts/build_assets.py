@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
 """Draws the static artwork of the profile README into assets/.
 
-Hero (name, the two degrees and the Faro to Braga line on a map of Portugal)
-and the project cards, each in a dark and a light variant. Standard library
-only. Run it after changing the text, the colours or the list of cards:
+Hero (name, the two degrees and the Faro to Braga line on a map of Portugal),
+in a dark and a light variant. Standard library only. Run it after changing
+the text or the colours:
 
     python3 scripts/build_assets.py
 
 The activity ring is drawn separately by scripts/activity.py.
 """
-import base64, math, os
+import math, os
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets")
 os.makedirs(OUT, exist_ok=True)
 
@@ -56,7 +56,7 @@ def hero(t):
     faro, braga = rpts[0], rpts[-1]
     ticks = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{t["land"]}" stroke="{t["line"]}" stroke-width="1.4"/>' for x, y in map(P, STOPS))
     L = 2000
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
   <title>David Serreira: MSc student in Informatics Engineering. From Faro (BSc, University of Algarve) to Braga (MSc, University of Minho).</title>
   <!-- left: identity -->
   <g>
@@ -90,65 +90,16 @@ def hero(t):
   <g opacity="0">{ticks}
     <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.6s" fill="freeze"/>
   </g>
-  <!-- train: travels the line, repeating -->
-  <circle r="4.5" fill="{t["text"]}" opacity="0">
-    <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.08;0.92;1" begin="4.4s" dur="6s" repeatCount="indefinite"/>
-    <animateMotion begin="4.4s" dur="6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.3 1"><mpath xlink:href="#route"/></animateMotion>
-  </circle>
   <!-- Faro -->
   <circle cx="{faro[0]:.1f}" cy="{faro[1]:.1f}" r="5.5" fill="{t["land"]}" stroke="{t["muted"]}" stroke-width="2.2"/>
   <text x="{faro[0]+16:.1f}" y="{faro[1]+22:.1f}" fill="{t["muted"]}" font-size="12" font-weight="600" letter-spacing="2.2">FARO</text>
   <!-- Braga -->
-  <circle cx="{braga[0]:.1f}" cy="{braga[1]:.1f}" r="6" fill="none" stroke="{t["accent"]}" stroke-width="1.5" opacity="0">
-    <animate attributeName="r" values="6;18" begin="4s" dur="2.4s" repeatCount="indefinite"/>
-    <animate attributeName="opacity" values="0.7;0" begin="4s" dur="2.4s" repeatCount="indefinite"/>
-  </circle>
   <circle cx="{braga[0]:.1f}" cy="{braga[1]:.1f}" r="5.5" fill="{t["accent"]}" stroke="{t["land"]}" stroke-width="2"/>
   <text x="{braga[0]+18:.1f}" y="{braga[1]+4:.1f}" fill="{t["accent"]}" font-size="12" font-weight="600" letter-spacing="2.2">BRAGA</text>
 </svg>
 '''
 
-# "Selected work": one column per project, a real screenshot on top and two
-# lines of text below. Screenshots live in assets/shots/ (740x480 JPEG).
-WORK = [
-    dict(shot="vetstock.jpg", title="VetStock",
-         text="Purchasing and stock management for a veterinary clinic.",
-         stack="React · Node.js · PostgreSQL"),
-    dict(shot="casacota.jpg", title="Casa Cota",
-         text="Chores calendar for a shared house, with stats.",
-         stack="React · Express · SQLite"),
-    dict(shot="faroliga.jpg", title="Faro Liga",
-         text="A points league for a store team's weekly sales.",
-         stack="React · Express · Tailwind"),
-]
-
-
-def work(t):
-    W, col, gap, img_h = 1200, 376, 36, 244
-    H = img_h + 120
-    parts = []
-    for k, p in enumerate(WORK):
-        x = k * (col + gap)
-        data = base64.b64encode(open(os.path.join(OUT, "shots", p["shot"]), "rb").read()).decode()
-        parts.append(f"""
-  <g>
-    <clipPath id="c{k}"><rect x="{x}" y="0" width="{col}" height="{img_h}" rx="8"/></clipPath>
-    <image href="data:image/jpeg;base64,{data}" x="{x}" y="0" width="{col}" height="{img_h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#c{k})"/>
-    <rect x="{x+0.5}" y="0.5" width="{col-1}" height="{img_h-1}" rx="8" fill="none" stroke="{t["line"]}"/>
-    <text x="{x}" y="{img_h+38}" fill="{t["text"]}" font-size="21" font-weight="600">{p["title"]}</text>
-    <text x="{x}" y="{img_h+66}" fill="{t["muted"]}" font-size="15">{p["text"]}</text>
-    <text x="{x}" y="{img_h+92}" fill="{t["sub"]}" font-size="13.5">{p["stack"]}</text>
-  </g>""")
-    alt = " ".join(f'{p["title"]}: {p["text"]}' for p in WORK)
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
-  <title>{alt}</title>{"".join(parts)}
-</svg>
-"""
-
-
 for name, t in THEMES.items():
     with open(f"{OUT}/hero-{name}.svg", "w", encoding="utf-8") as f:
         f.write(hero(t))
-    with open(f"{OUT}/work-{name}.svg", "w", encoding="utf-8") as f:
-        f.write(work(t))
-print("Wrote hero and work SVGs to", os.path.normpath(OUT))
+print("Wrote hero SVGs to", os.path.normpath(OUT))

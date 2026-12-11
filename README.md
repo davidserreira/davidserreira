@@ -4,16 +4,16 @@
   <img src="assets/hero-dark.svg" width="100%" alt="David Serreira. MSc student in Informatics Engineering. From Faro (BSc, University of Algarve, 2022–2025) to Braga (MSc, University of Minho, 2026–2028)." />
 </picture>
 
-I build web applications and I'm interested in software quality, formal methods and AI.
+MSc student in Informatics Engineering at the University of Minho. I build full-stack web applications and automate their deployment in the cloud. My interests are software quality, formal methods and AI.
 
 <br />
 
-#### Selected work
+#### Tech stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/work-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/work-light.svg" />
-  <img src="assets/work-dark.svg" width="100%" alt="Selected work. VetStock: purchasing and stock management for a veterinary clinic. Casa Cota: chores calendar for a shared house, with stats. Faro Liga: a points league for a store team's weekly sales." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=light&perline=13" />
+  <img src="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" width="100%" alt="Python, JavaScript, React, Node.js, Express, Tailwind CSS, PostgreSQL, SQLite, Docker, Ansible, Google Cloud, Linux, Git" />
 </picture>
 
 <br />
