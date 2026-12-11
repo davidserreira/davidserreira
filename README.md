@@ -36,54 +36,142 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 
 <sub>Projects coming soon.</sub>
 
-<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
-| Project | Course | What it does | Stack |
-|:--|:--|:--|:--|
-| [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
--->
-
 </details>
+
+<!-- BSc: courses follow the official study plan. To add a project, inside the course block replace the
+     "coming soon" line with:
+     <blockquote><a href="link">Project name</a> · One line on what it does. · <sub>Tech · Tech</sub></blockquote> -->
 
 <details>
 <summary><b>2024 – 2025</b> · BSc in Informatics Engineering, 3rd year · University of Algarve</summary>
-<br />
+<blockquote>
 
-<sub>Projects coming soon.</sub>
+<b>1st semester</b>
 
-<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
-| Project | Course | What it does | Stack |
-|:--|:--|:--|:--|
-| [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
--->
+<details><summary>Systems Analysis and Modelling</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Web Application Development</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Artificial Intelligence</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Human-Computer Interaction</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Computer Networks II</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
 
+<b>2nd semester</b>
+
+<details><summary>Compilers</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Computer Graphics</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Network and Service Management</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Software Engineering Laboratory</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Parallel and Distributed Systems</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Communication Techniques</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>2023 – 2024</b> · BSc in Informatics Engineering, 2nd year · University of Algarve</summary>
-<br />
+<blockquote>
 
-<sub>Projects coming soon.</sub>
+<b>1st semester</b>
 
-<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
-| Project | Course | What it does | Stack |
-|:--|:--|:--|:--|
-| [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
--->
+<details><summary>Algorithms and Data Structures</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Numerical Analysis I</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Databases</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Entrepreneurship</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Physics II</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
 
+<b>2nd semester</b>
+
+<details><summary>Software Engineering</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Logic and Computation</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Object-Oriented Programming</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Computer Networks I</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Operating Systems</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <details>
 <summary><b>2022 – 2023</b> · BSc in Informatics Engineering, 1st year · University of Algarve</summary>
-<br />
+<blockquote>
 
-<sub>Projects coming soon.</sub>
+<b>1st semester</b>
 
-<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
-| Project | Course | What it does | Stack |
-|:--|:--|:--|:--|
-| [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
--->
+<details><summary>Linear Algebra</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Mathematical Analysis I</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Discrete Mathematics</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Imperative Programming</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Digital Systems</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
 
+<b>2nd semester</b>
+
+<details><summary>Mathematical Analysis II</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Computer Architecture</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Physics I</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Programming Laboratory</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Probability and Statistics</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <br />
