@@ -8,16 +8,6 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 
 <br />
 
-#### Tech stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=light&perline=13" />
-  <img src="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" width="100%" alt="Python, JavaScript, React, Node.js, Express, Tailwind CSS, PostgreSQL, SQLite, Docker, Ansible, Google Cloud, Linux, Git" />
-</picture>
-
-<br />
-
 #### Academic work
 
 <!-- One block per school year, newest first. When 2027 – 2028 starts, move this block out of the comment.
@@ -173,6 +163,16 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 
 </blockquote>
 </details>
+
+<br />
+
+#### Tech stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=light&perline=13" />
+  <img src="https://skillicons.dev/icons?i=py%2Cjs%2Creact%2Cnodejs%2Cexpress%2Ctailwind%2Cpostgres%2Csqlite%2Cdocker%2Cansible%2Cgcp%2Clinux%2Cgit&theme=dark&perline=13" width="100%" alt="Python, JavaScript, React, Node.js, Express, Tailwind CSS, PostgreSQL, SQLite, Docker, Ansible, Google Cloud, Linux, Git" />
+</picture>
 
 <br />
 
