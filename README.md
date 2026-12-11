@@ -23,10 +23,33 @@ My interests are software quality, formal methods and AI.
 
 <details>
 <summary><b>2026 – 2027</b> · MSc in Informatics Engineering, 1st year · University of Minho</summary>
-<br />
+<blockquote>
 
-<sub>Projects coming soon.</sub>
+<b>Core courses</b>
 
+<details><summary>Data and Machine Learning</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Cloud Computing Applications and Services</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Formal Models in Software Engineering</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Software Requirements and Architectures</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+
+<b>Specialisation profiles</b>
+
+<details><summary>Software Development, Validation and Maintenance</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+<details><summary>Formal Methods of Programming</summary>
+<blockquote><sub>Projects coming soon.</sub></blockquote>
+</details>
+
+</blockquote>
 </details>
 
 <!-- BSc: courses follow the official study plan. To add a project, inside the course block replace the
