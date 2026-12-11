@@ -4,7 +4,7 @@
   <img src="assets/hero-dark.svg" width="100%" alt="David Serreira. MSc student in Informatics Engineering. From Faro (BSc, University of Algarve, 2022–2025) to Braga (MSc, University of Minho, 2026–2028)." />
 </picture>
 
-MSc student in Informatics Engineering at the University of Minho. I build full-stack web applications and automate their deployment in the cloud. My interests are software quality, formal methods and AI.
+MSc student in Informatics Engineering at the University of Minho. My interests are software quality, formal methods and AI.
 
 <br />
 
