@@ -31,7 +31,6 @@ BORDER = [(-8.87,41.87),(-8.75,41.97),(-8.52,42.08),(-8.20,42.15),(-8.08,42.02),
 # Ends: University of Algarve, Gambelas campus (Faro) and University of Minho, Gualtar campus (Braga).
 ROUTE = [(-7.972,37.044),(-8.25,37.20),(-8.50,37.75),(-8.60,38.20),(-8.91,38.63),(-9.10,38.77),(-8.72,39.22),(-8.47,39.46),
 (-8.63,39.91),(-8.43,40.21),(-8.64,40.64),(-8.60,41.15),(-8.397,41.561)]
-STOPS = [(-9.10,38.77),(-8.43,40.21),(-8.60,41.15)]  # Lisboa, Coimbra, Porto (unlabelled ticks)
 
 def proj(scale, ox, oy):
     k = math.cos(math.radians(39.6))
@@ -55,7 +54,6 @@ def hero(t):
     land = " ".join(f"{x:.1f},{y:.1f}" for x, y in map(P, BORDER))
     rpts = list(map(P, ROUTE)); route = smooth(rpts)
     faro, braga = rpts[0], rpts[-1]
-    ticks = "".join(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="2.6" fill="{t["land"]}" stroke="{t["line"]}" stroke-width="1.4"/>' for x, y in map(P, STOPS))
     L = 2000
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">
   <title>David Serreira: MSc student in Informatics Engineering. From Faro (BSc, University of Algarve) to Braga (MSc, University of Minho).</title>
@@ -88,9 +86,6 @@ def hero(t):
   <path id="route" d="{route}" fill="none" stroke="{t["accent"]}" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="{L}" stroke-dashoffset="{L}" pathLength="{L}">
     <animate attributeName="stroke-dashoffset" from="{L}" to="0" begin="0.8s" dur="3.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.45 0 0.2 1"/>
   </path>
-  <g opacity="0">{ticks}
-    <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.6s" fill="freeze"/>
-  </g>
   <!-- Faro -->
   <circle cx="{faro[0]:.1f}" cy="{faro[1]:.1f}" r="5.5" fill="{t["land"]}" stroke="{t["muted"]}" stroke-width="2.2"/>
   <text x="{faro[0]+16:.1f}" y="{faro[1]+22:.1f}" fill="{t["muted"]}" font-size="12" font-weight="600" letter-spacing="2.2">FARO</text>
