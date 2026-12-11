@@ -190,6 +190,20 @@ My interests are software quality, formal methods and AI.
 
 <br />
 
+<!--
+  CERTIFICATIONS: hidden until the first one is added. To show it,
+  move the heading, the table and the <br /> out of this comment.
+  One row per certificate, newest first; the last column links to the credential.
+
+#### Certifications
+
+| Certificate | Issued by | Date | |
+|:--|:--|:--|:--|
+| Certificate name | Organisation | Mon YYYY | [Credential](https://example.com) |
+
+<br />
+-->
+
 #### Tech stack
 
 <picture>
