@@ -18,32 +18,29 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 
 <br />
 
-<!--
-  ACADEMIC WORK, one block per school year, newest first.
-  Everything between these comment markers stays hidden on the profile.
-  To show a year: fill in its table, then move the heading and that year's
-  <details> block above this comment (or delete the markers around them).
-  One row per project; the link can point to the repo or to a report.
-
 #### Academic work
 
-<details open>
+<!-- One block per school year, newest first. When 2027 – 2028 starts, move this block out of the comment.
+<details>
 <summary><b>2027 – 2028</b> · MSc in Informatics Engineering, 2nd year · University of Minho</summary>
 <br />
 
-| Project | Course | What it does | Stack |
-|:--|:--|:--|:--|
-| [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
+<sub>Projects coming soon.</sub>
 
 </details>
+-->
 
 <details>
 <summary><b>2026 – 2027</b> · MSc in Informatics Engineering, 1st year · University of Minho</summary>
 <br />
 
+<sub>Projects coming soon.</sub>
+
+<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
 | Project | Course | What it does | Stack |
 |:--|:--|:--|:--|
 | [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
+-->
 
 </details>
 
@@ -51,9 +48,13 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 <summary><b>2024 – 2025</b> · BSc in Informatics Engineering, 3rd year · University of Algarve</summary>
 <br />
 
+<sub>Projects coming soon.</sub>
+
+<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
 | Project | Course | What it does | Stack |
 |:--|:--|:--|:--|
 | [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
+-->
 
 </details>
 
@@ -61,9 +62,13 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 <summary><b>2023 – 2024</b> · BSc in Informatics Engineering, 2nd year · University of Algarve</summary>
 <br />
 
+<sub>Projects coming soon.</sub>
+
+<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
 | Project | Course | What it does | Stack |
 |:--|:--|:--|:--|
 | [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
+-->
 
 </details>
 
@@ -71,14 +76,17 @@ MSc student in Informatics Engineering at the University of Minho. My interests 
 <summary><b>2022 – 2023</b> · BSc in Informatics Engineering, 1st year · University of Algarve</summary>
 <br />
 
+<sub>Projects coming soon.</sub>
+
+<!-- To fill in: delete the "coming soon" line and uncomment this table, one row per project.
 | Project | Course | What it does | Stack |
 |:--|:--|:--|:--|
 | [Name](https://github.com/davidserreira/repo) | Course name | One line on what it does. | Tech · Tech |
+-->
 
 </details>
 
 <br />
--->
 
 #### Activity
 
